@@ -1,4 +1,4 @@
-# 🚗 Car Sharing App
+# 🚗 UrbanRide Platform
 
 **Car Sharing App** is a full-stack web application built with Spring Boot that enables users to book, manage, and pay for car rentals. It supports role-based access for customers and managers, integrates with Stripe for payments, and uses Telegram for notifications.
 
